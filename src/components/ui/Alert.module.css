@@ -1,0 +1,32 @@
+.alert {
+  position: relative;
+  width: 100%;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.default {
+  background-color: var(--background);
+  color: var(--foreground);
+}
+
+.destructive {
+  border-color: var(--destructive);
+  color: var(--destructive);
+}
+
+.title {
+  font-weight: 600;
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+}
+
+.description {
+  font-size: 0.875rem;
+  line-height: 1.5;
+  opacity: 0.9;
+}
